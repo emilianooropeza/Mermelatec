@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mermelatec: conservas y mermeladas artesanales con identidad mexicana. Descubre Incógnita, nuestro sabor distintivo.">
+  <meta name="theme-color" content="#65152f">
+  <title>Mermelatec | El secreto está en cada bocado</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Un sabor mexicano diferente · Conoce nuestra primera creación</div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Mermelatec, inicio">
+      <img src="assets/logo-mermelatec.png" alt="Logotipo de Mermelatec">
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#productos">Productos</a>
+      <a href="#ingredientes">Ingredientes</a>
+      <a href="#elaboracion">Elaboración</a>
+      <a href="#empresa">La empresa</a>
+      <a href="#ubicacion">Ubicación</a>
+      <a href="#desarrollo">Desarrollo tecnológico</a>
+    </nav>
+    <button class="cart-trigger" id="openCart" aria-label="Abrir carrito">
+      <span>Carrito</span><span class="cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Mermeladas y conservas con identidad mexicana</p>
+        <h1>El secreto está<br><em>en cada bocado.</em></h1>
+        <p class="hero-text">Descubre una propuesta artesanal que combina ingredientes de origen mexicano con una personalidad propia.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#productos">Conocer Incógnita</a>
+          <a class="text-link" href="#empresa">Conoce Mermelatec <span>↗</span></a>
+        </div>
+        <div class="hero-notes">
+          <span><b>250 g</b> presentación de referencia</span>
+          <span><b>$25</b> precio individual</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Presentación ilustrativa del tarrito Incógnita">
+        <div class="ornament ornament-one"></div>
+        <div class="ornament ornament-two"></div>
+        <div class="jar jar-hero">
+          <div class="jar-lid"></div>
+          <div class="jar-neck"></div>
+          <div class="jar-body">
+            <div class="jam-glow"></div>
+            <img class="jar-label" src="assets/etiqueta-incognita.png" alt="Etiqueta de Incógnita">
+          </div>
+        </div>
+        <div class="hero-stamp"><span>El sabor</span><strong>Incógnita</strong><small>La primera creación</small></div>
+        <p class="art-caption">Una experiencia por descubrir</p>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Características de la marca">
+      <div><span class="strip-icon">✦</span><strong>Identidad mexicana</strong><small>Inspiración en ingredientes nacionales</small></div>
+      <div><span class="strip-icon">❖</span><strong>Receta distintiva</strong><small>Una combinación fuera de lo común</small></div>
+      <div><span class="strip-icon">♡</span><strong>Hecha con cuidado</strong><small>Atención a cada etapa del producto</small></div>
+    </section>
+
+    <section class="section products-section" id="productos">
+      <div class="section-heading">
+        <div><p class="eyebrow">Nuestra selección</p><h2>Un sabor que despierta curiosidad</h2></div>
+        <p>Por ahora, Incógnita es el único sabor disponible. Estamos preparando nuevas combinaciones inspiradas en ingredientes mexicanos.</p>
+      </div>
+      <article class="product-card">
+        <div class="product-visual">
+          <span class="product-ribbon">Sabor principal</span>
+          <div class="jar jar-product">
+            <div class="jar-lid"></div><div class="jar-neck"></div>
+            <div class="jar-body"><img class="jar-label" src="assets/etiqueta-incognita.png" alt="Etiqueta Incógnita"></div>
+          </div>
+          <div class="grape-decoration">✦</div>
+        </div>
+        <div class="product-info">
+          <p class="eyebrow">Mermelatec · Colección original</p>
+          <h3>Incógnita</h3>
+          <p class="product-subtitle">Mermelada de nopal y uva morada</p>
+          <p>Una mezcla distintiva de nopal, extracto y cáscara de uva morada, acompañada de una mezcla de vinos frutales.</p>
+          <div class="product-meta"><span>Presentación de referencia</span><strong>250 g</strong></div>
+          <div class="price-row"><div><strong class="price">$25 <small>MXN</small></strong><span>Precio por tarrito</span></div><div><strong class="wholesale-price">$18 <small>MXN</small></strong><span>Por unidad a mayoreo*</span></div></div>
+          <button class="button button-wine add-to-cart" data-product="incognita">Agregar al carrito</button>
+          <small class="fine-print">*Precio de mayoreo propuesto a partir de 12 unidades. Precios estimados para el proyecto.</small>
+        </div>
+      </article>
+      <div class="catalog-note"><span>✧</span><div><strong>Una marca que irá creciendo.</strong><p>Los siguientes sabores se presentan como ideas de próximos lanzamientos; todavía no están disponibles para compra.</p></div></div>
+    </section>
+
+    <section class="section ingredients-section" id="ingredientes">
+      <div class="section-heading centered">
+        <p class="eyebrow">La esencia de Incógnita</p>
+        <h2>Ingredientes que cuentan una historia</h2>
+        <p>La combinación que distingue a nuestro primer sabor.</p>
+      </div>
+      <div class="ingredient-grid">
+        <article class="ingredient-card"><div class="ingredient-symbol">🌵</div><h3>Nopal</h3><p>Ingrediente vegetal emblemático de México y base de nuestra propuesta.</p></article>
+        <article class="ingredient-card"><div class="ingredient-symbol">🍇</div><h3>Uva morada</h3><p>Extracto y cáscara de uva morada para aportar carácter y personalidad.</p></article>
+        <article class="ingredient-card"><div class="ingredient-symbol">✧</div><h3>Vinos frutales</h3><p>Una mezcla de vinos frutales que completa el perfil distintivo de Incógnita.</p></article>
+      </div>
+      <p class="ingredient-footnote">Los ingredientes se muestran conforme a la información proporcionada para el proyecto. La formulación final, cantidades y declaración de alérgenos deberán validarse para el etiquetado comercial.</p>
+    </section>
+
+    <section class="section process-section" id="elaboracion">
+      <div class="process-intro">
+        <p class="eyebrow">De los ingredientes al tarrito</p>
+        <h2>¿Cómo se realiza?</h2>
+        <p>Una vista general de las etapas de elaboración de una conserva artesanal. La receta, temperaturas y tiempos específicos dependen de la formulación validada.</p>
+      </div>
+      <div class="process-steps">
+        <article><span>01</span><div class="process-icon">✦</div><h3>Selección</h3><p>Revisión y selección de ingredientes y materias primas.</p></article>
+        <article><span>02</span><div class="process-icon">◇</div><h3>Preparación</h3><p>Limpieza, acondicionamiento y preparación de los ingredientes.</p></article>
+        <article><span>03</span><div class="process-icon">♨</div><h3>Elaboración</h3><p>Integración de los componentes y preparación de la mezcla según la receta.</p></article>
+        <article><span>04</span><div class="process-icon">▣</div><h3>Envasado</h3><p>Envasado, identificación, etiquetado y revisión del producto terminado.</p></article>
+      </div>
+    </section>
+
+    <section class="section upcoming-section" id="proximos-sabores">
+      <div class="section-heading">
+        <div><p class="eyebrow">Lo que viene</p><h2>Tradición mexicana, nuevas combinaciones</h2></div>
+        <p>Ideas de sabores que podrían formar parte de futuras colecciones de Mermelatec.</p>
+      </div>
+      <div class="flavor-grid">
+        <article class="flavor-card flavor-guava"><div class="flavor-art">✿</div><div><span>Próximamente</span><h3>Guayaba Dorada</h3><p>Guayaba con canela.</p></div></article>
+        <article class="flavor-card flavor-tuna"><div class="flavor-art">✺</div><div><span>Próximamente</span><h3>Tuna Real</h3><p>Tuna roja con un toque cítrico.</p></div></article>
+        <article class="flavor-card flavor-tejocote"><div class="flavor-art">❋</div><div><span>Próximamente</span><h3>Tradición de Tejocote</h3><p>Tejocote con canela.</p></div></article>
+        <article class="flavor-card flavor-jamaica"><div class="flavor-art">✿</div><div><span>Próximamente</span><h3>Jamaica Tropical</h3><p>Jamaica con guayaba.</p></div></article>
+      </div>
+    </section>
+
+    <section class="wholesale-banner">
+      <div><p class="eyebrow">Para compartir</p><h2>¿Buscas una compra por volumen?</h2><p>Pregunta por el precio estimado de mayoreo de Incógnita.</p></div>
+      <div class="wholesale-callout"><strong>$18</strong><span>MXN por tarrito<br>desde 12 unidades*</span><a href="#productos">Ver producto</a></div>
+    </section>
+
+    <section class="section company-section" id="empresa">
+      <div class="company-logo-wrap"><img src="assets/logo-mermelatec.png" alt="Logotipo Mermelatec"></div>
+      <div class="company-copy">
+        <p class="eyebrow">Conoce nuestra esencia</p>
+        <h2>Una marca con raíces y creatividad.</h2>
+        <p>Mermelatec es una propuesta de conservas y mermeladas artesanales elaboradas principalmente a base de nopal, combinando frutas, especias y otros ingredientes para crear sabores que conectan lo tradicional con nuevas experiencias.</p>
+        <div class="mission-grid">
+          <div><span>Misión</span><p>Elaborar y comercializar mermeladas y conservas artesanales de calidad, con ingredientes seleccionados y combinaciones originales.</p></div>
+          <div><span>Visión</span><p>Consolidarse como una marca reconocida y preferida en el mercado de mermeladas y conservas artesanales.</p></div>
+        </div>
+        <div class="values-line"><b>Nuestros valores</b><span>Naturalidad</span><span>Calidad</span><span>Innovación</span><span>Autenticidad</span><span>Sostenibilidad</span></div>
+      </div>
+    </section>
+
+    <section class="section stock-location-section" id="ubicacion">
+      <div class="section-heading">
+        <div><p class="eyebrow">Operación y distribución</p><h2>Ubicación e inventario</h2></div>
+        <p>Información de referencia del proyecto empresarial. Las ubicaciones se plantean como propuestas y deben confirmarse antes de presentarse como establecimientos en operación.</p>
+      </div>
+      <div class="stock-panel">
+        <div class="stock-main">
+          <div><span class="stock-label">Inventario inicial estimado</span><h3><span id="stockValue">100</span> <small>tarritos</small></h3><p>Incógnita · presentación de 250 g</p></div>
+          <div class="stock-indicator"><span id="stockStatus">Disponibilidad inicial</span><div class="stock-track"><i id="stockBar"></i></div></div>
+        </div>
+        <div class="stock-details"><div><span>Precio individual</span><strong>$25 MXN</strong></div><div><span>Precio mayoreo*</span><strong>$18 MXN</strong></div><div><span>Valor potencial individual</span><strong id="stockValueMoney">$2,500 MXN</strong></div></div>
+        <small class="fine-print">Inventario ficticio de demostración para una tienda que inicia. El sitio actualiza las unidades localmente al registrar un pedido de prueba; no representa existencias físicas verificadas.</small>
+      </div>
+      <div class="location-grid">
+        <article class="location-card"><span class="location-type">Punto de venta propuesto</span><h3>Establecimiento comercial</h3><p>Av. Tláhuac núm. 4764, colonia Cerro de la Estrella, alcaldía Iztapalapa, Ciudad de México.</p><small>Local de referencia de aproximadamente 30 m². Dirección y disponibilidad por confirmar.</small></article>
+        <article class="location-card"><span class="location-type">Centro de almacenamiento</span><h3>Almacén y distribución</h3><p>Prolongación Canal de Garay 281, interior B, zona de San Juan Joya, Iztapalapa, Ciudad de México.</p><small>Bodega de referencia de aproximadamente 140 m². Uso, dirección exacta y disponibilidad por confirmar.</small></article>
+      </div>
+    </section>
+
+    <section class="contact-band" id="contacto">
+      <div><p class="eyebrow">Estamos para atenderte</p><h2>¿Te interesa probar Incógnita?</h2><p>Prepara tu pedido desde el carrito y copia el resumen para compartirlo con Mermelatec.</p></div>
+      <button class="button button-cream" id="contactCart">Preparar mi pedido</button>
+    </section>
+
+    <section class="section tech-section" id="desarrollo">
+      <div class="tech-heading"><p class="eyebrow">Apartado académico · 4.3</p><h2>Desarrollo Tecnológico</h2><p>Un resumen visual de la metodología, las herramientas y el valor publicitario del sitio web.</p></div>
+      <div class="tech-grid">
+        <article class="tech-card">
+          <span class="tech-number">4.3.1</span><h3>Metodología y requerimientos</h3>
+          <div class="tech-stack"><div><b class="tech-badge html-badge">HTML</b><span>Estructura</span></div><div><b class="tech-badge css-badge">CSS</b><span>Diseño</span></div><div><b class="tech-badge js-badge">JS</b><span>Funciones</span></div></div>
+          <p class="tech-short">Diseño adaptable · Navegador web · Conexión a internet</p>
+        </article>
+        <article class="tech-card">
+          <span class="tech-number">4.3.2</span><h3>Asistentes y herramientas</h3>
+          <div class="tools-list">
+            <div><b>VS</b><span><strong>Visual Studio Code</strong><small>Edición y modificación de archivos</small></span></div>
+            <div><b>GH</b><span><strong>GitHub</strong><small>Organización y publicación del proyecto</small></span></div>
+            <div><b>AI</b><span><strong>ChatGPT</strong><small>Apoyo para código, correcciones e ideas</small></span></div>
+            <div><b>CH</b><span><strong>Google Chrome</strong><small>Visualización y pruebas</small></span></div>
+            <div><b>DT</b><span><strong>Chrome DevTools</strong><small>Inspección y revisión de errores y adaptación</small></span></div>
+          </div>
+        </article>
+        <article class="tech-card">
+          <span class="tech-number">4.3.3</span><h3>Impacto de las páginas web en la publicidad</h3>
+          <div class="impact-list"><span>◎ Mayor alcance</span><span>♡ Atracción de clientes</span><span>▣ Promoción de productos</span><span>↗ Presencia de marca</span><span>＋ Apoyo a las ventas</span></div>
+          <p class="tech-short">Una página web permite presentar la marca, comunicar sus productos y facilitar el contacto con nuevos consumidores.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><img src="assets/logo-mermelatec.png" alt="Mermelatec"><p>El secreto está en cada bocado.</p></div>
+    <div class="footer-links"><a href="#productos">Productos</a><a href="#empresa">La empresa</a><a href="#ubicacion">Ubicación</a><a href="#desarrollo">Desarrollo tecnológico</a></div>
+    <small>© <span id="year"></span> Mermelatec · Sitio demostrativo del proyecto empresarial.</small>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="drawer-head"><div><p class="eyebrow">Tu selección</p><h2 id="cartTitle">Carrito de compras</h2></div><button class="close-cart" id="closeCart" aria-label="Cerrar carrito">×</button></div>
+      <div id="cartItems" class="cart-items"><p class="empty-cart">Tu carrito está vacío. Agrega Incógnita para comenzar.</p></div>
+      <div class="cart-summary"><div><span>Unidades</span><strong id="cartUnits">0</strong></div><div><span>Precio aplicado</span><strong id="cartPricing">—</strong></div><div class="total-line"><span>Total estimado</span><strong id="cartTotal">$0 MXN</strong></div><small>Mayoreo propuesto desde 12 unidades. El pedido es demostrativo y no procesa pagos.</small><button class="button button-wine checkout-button" id="prepareOrder" disabled>Preparar pedido</button></div>
+    </aside>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
